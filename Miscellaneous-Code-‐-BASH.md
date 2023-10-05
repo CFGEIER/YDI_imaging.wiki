@@ -1,0 +1,1 @@
+These folders contain (mostly) BASH scripts used for prior analyses. Each folder will have the *.csh file and a README.txt file describing the intent of the script and key lines, variables, etc., to modify for your use.  
