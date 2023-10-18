@@ -1,3 +1,3 @@
 Welcome to the YDI_imaging wiki! 
 
-This site will contain all code for neuroimaging projects in the YDI lab. 
+This space will be for useful code related to neuroimaging projects in the YDI lab. 
